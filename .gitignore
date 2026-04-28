@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native specific
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Build output and temp folders
+lib/
+build/
+dist/
+.module-dev/
+
+# sample-module sync destination (prevent committing synced files inside the app's node_modules if you ever copy them out, though node_modules is already ignored)
+SampleApp/node_modules/
